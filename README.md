@@ -8,9 +8,6 @@ This README describes **exactly what the current code does**, so you can predict
 change it safely. Part 1 explains the behaviour, Part 2 is the configuration reference, and Part 3 is a guide
 for anyone (human or AI agent) modifying the code.
 
-> **Keep this file in sync.** Any change to `ESSENTIAL.ino` that changes behaviour, a constant's meaning or
-> a default value must update the matching section here in the same change.
-
 ---
 
 ## Contents
