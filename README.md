@@ -1,12 +1,5 @@
 # ELEC1601 Essentials Robot — `ESSENTIAL.ino`
-
-A two-servo robot with three IR sensors (left, front, right) that drives through a maze corridor. On every
-pass of `loop()` it reads the sensors, picks one **scenario code (0–10)**, shows that code on three LEDs, and
-runs that scenario's manoeuvre.
-
-This README describes **exactly what the current code does**, so you can predict the robot, tune it, and
-change it safely. Part 1 explains the behaviour, Part 2 is the configuration reference, and Part 3 is a guide
-for anyone (human or AI agent) modifying the code.
+Entailes the project I did for ELEC1601 in Usyd focusing on Computer Architecture and Embedded Systems
 
 ---
 
